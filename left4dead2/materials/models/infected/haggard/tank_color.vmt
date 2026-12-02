@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/infected/haggard/titan_color"
+    "$bumpmap"     "models/infected/haggard/titan_normal"
+    "$phong" "1"
+    "$phongexponent" "18"
+    "$phongboost" "0.65"
+    "$phongfresnelranges" "[0.1 0.4 0.9]"
+    "$rimlight" "1"
+    "$rimlightexponent" "6"
+    "$rimlightboost" "0.45"
+    "$halflambert" "1"
+}
