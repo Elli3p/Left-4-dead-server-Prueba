@@ -1,0 +1,42 @@
+VertexLitGeneric
+{
+$baseTexture "models\itr\cml"
+$shinyblood 1
+$shinybloodexponent 8
+$halflambert 1
+$bumpmap "effects/flat_normal"
+$phong 1
+$phongboost 10
+$phongexponent 1
+$phongtint "[.4 .8 1]"
+$phongfresnelranges "[1 0 .05]"
+$allowdiffusemodulation 0
+
+$rand 0
+$one 1
+$zero 0
+$two 2
+$three 3
+
+"Proxies"
+{
+
+	"EntityRandom"
+           	 {
+                "scale" "2"
+                "resultVar" "$rand"
+               	}
+
+	"LessOrEqual"
+     	   {
+          	  "LessEqualVar" "$one"
+          	  "greaterVar" "$zero"
+          	  "srcVar1" "$rand"
+           	  "srcVar2" "$one"            
+          	  "resultVar" "$alpha"    
+       	  }
+
+
+}
+
+}
