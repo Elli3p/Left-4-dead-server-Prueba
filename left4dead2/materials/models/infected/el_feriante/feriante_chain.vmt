@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/infected/el_feriante/feriante_chain"
+	"$bumpmap"     "models/infected/el_feriante/feriante_chain_n"
+	"$phong" "1"
+	"$phongexponent" "38"
+	"$phongboost" "1.5"
+	"$phongfresnelranges" "[0.12 0.48 0.95]"
+	"$rimlight" "1"
+	"$rimlightexponent" "6"
+	"$rimlightboost" "0.45"
+	"$halflambert" "1"
+	"$nocull" "0"
+}
